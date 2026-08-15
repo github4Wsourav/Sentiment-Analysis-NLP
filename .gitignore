@@ -1,0 +1,13 @@
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large pickle models / artifacts if any ignored or tracked
+# models/*.pkl
+
+# IDE & Editor settings
+.vscode/
+.idea/
+.ipynb_checkpoints/
